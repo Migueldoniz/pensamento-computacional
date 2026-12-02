@@ -915,7 +915,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo1',
-    act: 'JOGO 1/3',
+    act: 'JOGO 1/5',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“Precisamos evitar duas aulas na mesma sala.”',
@@ -934,7 +934,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo2',
-    act: 'JOGO 2/3',
+    act: 'JOGO 2/5',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“Receber → validar → selecionar → comparar → decidir.”',
@@ -953,7 +953,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo3',
-    act: 'JOGO 3/3',
+    act: 'JOGO 3/5',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“if (novoInicio < fimExistente && novoFim > inicioExistente) return CONFLITO”',
