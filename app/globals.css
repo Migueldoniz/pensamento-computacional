@@ -775,6 +775,34 @@ mark {
   line-height: 1.15;
 }
 
+/* Tabela de apoio (ex.: níveis × analogias) */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.tbl th,
+.tbl td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.tbl th {
+  background: var(--panel-2);
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.tbl td:first-child {
+  font-weight: 700;
+}
+
 /* Item numerado (regras, listas): número fixo e o texto quebra na própria coluna */
 .rule-row {
   display: flex;

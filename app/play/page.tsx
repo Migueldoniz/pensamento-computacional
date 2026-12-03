@@ -377,6 +377,28 @@ function PlayerInner() {
         {phase.artList?.map((k) => (
           <AnalogyArt key={k} kind={k} />
         ))}
+        {phase.table && (
+          <div className="table-wrap">
+            <table className="tbl">
+              <thead>
+                <tr>
+                  {phase.table.head.map((h, i) => (
+                    <th key={i}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {phase.table.rows.map((r, ri) => (
+                  <tr key={ri}>
+                    {r.map((c, ci) => (
+                      <td key={ci}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
 
         {phase.kind === 'objetivos' && (
           <div className="col" style={{ gap: 8 }}>

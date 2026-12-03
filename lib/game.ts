@@ -75,6 +75,7 @@ export interface Phase {
   artList?: ('goal' | 'airport' | 'delivery' | 'checklist' | 'levels')[] // ilustrações de analogia (qualquer fase)
   analogyDelta?: ('sandwich' | 'map')[] // analogias da Aula 1 estendidas (v1 → e se…)
   recap?: { name: string; detail?: string }[] // retomada: conceitos da aula anterior
+  table?: { head: string[]; rows: string[][] } // tabela genérica de apoio
   bullets?: string[] // kind 'conceito' (etiquetas curtas)
   questions?: string[] // kind 'conceito' (perguntas orientadoras)
   filter?: { ok: boolean; text: string }[] // kind 'conceito' (o que importa × o que não importa)
@@ -880,10 +881,19 @@ export const PHASES: Phase[] = [
       {
         label: 'Execução',
         detail:
-          'O que faz. Ex.: rodar 14h–15h + 14h30–15h30 → recusa; 15h–16h → aceita.',
+          'O que faz. Ex.: já existe reserva das 14h às 15h; chega um pedido das 14h30 às 15h30; o sistema responde “recusado”.',
       },
     ],
-    note: 'A interface é o que uma camada precisa saber da outra. O resto fica escondido.',
+    table: {
+      head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
+      rows: [
+        ['Problema', '“preciso matar a fome”', '“preciso chegar ao hospital”'],
+        ['Algoritmo', '“pão → recheio → fechar”', '“pegar a linha A, descer na praça, pegar a B”'],
+        ['Programa', '“receita escrita: forno a 180 °C por 5 min”', '“app de navegação com o mapa e os tempos”'],
+        ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, o trajeto levou 20 min”'],
+      ],
+    },
+    note: 'Na Aula 1, vocês pararam na linha do ALGORITMO (as instruções / o trajeto). Hoje: as outras três.',
     sources: [
       'Wing (2008): o processo de abstração introduz camadas; interfaces bem definidas permitem construir sistemas complexos.',
       'Armoni (2013): hierarquia PGK — problema → algoritmo → programa → execução.',
@@ -901,13 +911,12 @@ export const PHASES: Phase[] = [
     prompt: '',
     kind: 'pesquisa',
     research: {
-      intro: 'Leia o trecho e responda com as suas palavras.',
-      prompt:
-        'Segundo Wing (2008), o que o processo de abstração introduz — e o que as interfaces entre camadas permitem?',
-      sourceLabel: 'Abrir a fonte (Wing, 2008)',
+      intro: 'Leia as três fontes e responda com as suas palavras.',
+      prompt: 'Com base nas três fontes, por que vale a pena descrever um problema em níveis?',
+      sourceLabel: 'Abrir as fontes (3)',
       sourceUrl: '/fonte3',
       minutes: 3,
-      hint: 'Procure a palavra “camadas” e a expressão “interfaces bem definidas”.',
+      hint: 'Procure: o que a abstração introduz (Wing); e quais são os quatro níveis (Armoni/Perrenet).',
     },
     robotThinking: 'Aguardando a pesquisa…',
     robotCorrect: '',

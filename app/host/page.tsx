@@ -76,16 +76,16 @@ function HostInner() {
       return
     }
     let alive = true
-    ;(async () => {
-      const r = await recordRoom()
-      if (!alive) return
-      try {
-        localStorage.setItem(`oa_host:${r.code}`, r.token)
-      } catch {
-        /* ignore */
-      }
-      router.replace(`/host?room=${r.code}`)
-    })()
+      ; (async () => {
+        const r = await recordRoom()
+        if (!alive) return
+        try {
+          localStorage.setItem(`oa_host:${r.code}`, r.token)
+        } catch {
+          /* ignore */
+        }
+        router.replace(`/host?room=${r.code}`)
+      })()
     return () => {
       alive = false
     }
@@ -95,24 +95,24 @@ function HostInner() {
   useEffect(() => {
     if (!room) return
     let alive = true
-    ;(async () => {
-      const s = await getSnapshot(room)
-      if (!alive) return
-      if (!s) {
-        setNotFound(true)
-        return
-      }
-      setOffset(s.serverNow - Date.now())
-      setIndex(s.index)
-      setRevealed(s.revealed)
-      setVotes(s.votes)
-      setScores(s.scores || {})
-      setRespostas(s.respostas || [])
-      setTotalPlayers(s.players || 0)
-      setSeason(s.season || '1')
-      setDeadline(s.deadline ?? null)
-      initialized.current = true
-    })()
+      ; (async () => {
+        const s = await getSnapshot(room)
+        if (!alive) return
+        if (!s) {
+          setNotFound(true)
+          return
+        }
+        setOffset(s.serverNow - Date.now())
+        setIndex(s.index)
+        setRevealed(s.revealed)
+        setVotes(s.votes)
+        setScores(s.scores || {})
+        setRespostas(s.respostas || [])
+        setTotalPlayers(s.players || 0)
+        setSeason(s.season || '1')
+        setDeadline(s.deadline ?? null)
+        initialized.current = true
+      })()
     return () => {
       alive = false
     }
@@ -394,6 +394,28 @@ function HostInner() {
           {phase.artList?.map((k) => (
             <AnalogyArt key={k} kind={k} />
           ))}
+          {phase.table && (
+            <div className="table-wrap">
+              <table className="tbl">
+                <thead>
+                  <tr>
+                    {phase.table.head.map((h, i) => (
+                      <th key={i}>{h}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {phase.table.rows.map((r, ri) => (
+                    <tr key={ri}>
+                      {r.map((c, ci) => (
+                        <td key={ci}>{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
 
           {phase.kind === 'objetivos' && (
             <div className="col" style={{ gap: 10 }}>
@@ -742,12 +764,6 @@ function HostInner() {
               </div>
               <div className="bubble" style={{ borderColor: 'var(--accent)' }}>{phase.prompt}</div>
             </div>
-          )}
-
-          {phase.kind === 'info' && !phase.explain && (
-            <p className="muted" style={{ margin: 0 }}>
-              {phase.id === 'boot' ? 'Leia a missão e aguarde a turma entrar.' : 'Fechamento: conecte com a próxima aula.'}
-            </p>
           )}
 
           {phase.sources && (
