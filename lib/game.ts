@@ -901,12 +901,12 @@ export const PHASES: Phase[] = [
     kind: 'conceito',
     artList: ['sandwich', 'map'],
     table: {
-      head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
+      head: ['Nível', 'Sanduíche', 'Rota', 'Agendador (hoje)'],
       rows: [
-        ['Problema', '“preciso matar a fome”', '“preciso chegar ao hospital”'],
-        ['Algoritmo', '“pão → recheio → fechar”', '“pegar a linha A, descer na praça, pegar a B”'],
-        ['Programa', '“receita escrita: forno a 180 °C por 5 min”', '“app de navegação com o mapa e os tempos”'],
-        ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, o trajeto levou 20 min”'],
+        ['Problema', '“preciso matar a fome”', '“preciso chegar ao hospital”', 'evitar duas aulas na mesma sala'],
+        ['Algoritmo', '“pão → recheio → fechar”', '“pegar a linha A, descer na praça, pegar a B”', 'receber → validar → comparar → decidir'],
+        ['Programa', '“receita escrita: forno a 180 °C”', '“app de navegação com o mapa”', 'a função que recebe duas datas e devolve verdadeiro/falso'],
+        ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, levou 20 min”', 'pedido 14h30–15h30 sobre a reserva 14h–15h → “recusado”'],
       ],
     },
     definition:
