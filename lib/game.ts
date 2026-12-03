@@ -895,19 +895,11 @@ export const PHASES: Phase[] = [
     id: 'a3_exemplos',
     act: 'EXEMPLOS',
     activity: 2,
-    title: 'Os mesmos exemplos — antes e depois',
+    title: 'Os mesmos exemplos, nos quatro níveis',
     prompt:
-      'Os mesmos exemplos da Aula 1. Antes: vocês só viram o nível do ALGORITMO. Depois: os quatro níveis.',
+      'Na Aula 1, vocês ficaram só no nível do ALGORITMO. Agora, os MESMOS exemplos — o sanduíche e a rota — nos quatro níveis.',
     kind: 'conceito',
     artList: ['sandwich', 'map'],
-    contrast: {
-      leftTitle: 'Antes (Aula 1)',
-      leftText: 'O sanduíche eram as INSTRUÇÕES.\nA rota era o TRAJETO.',
-      leftNote: 'só o nível do ALGORITMO',
-      rightTitle: 'Depois (Aula 3)',
-      rightText: 'Os mesmos exemplos, nos QUATRO níveis.',
-      rightNote: 'problema → algoritmo → programa → execução',
-    },
     table: {
       head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
       rows: [
@@ -919,7 +911,7 @@ export const PHASES: Phase[] = [
     },
     definition:
       'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
-    robotThinking: 'Comparando antes e depois…',
+    robotThinking: 'Aplicando aos exemplos…',
     robotCorrect: '',
     robotWrong: '',
   },
