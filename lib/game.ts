@@ -895,20 +895,22 @@ export const PHASES: Phase[] = [
     id: 'a3_exemplos',
     act: 'EXEMPLOS',
     activity: 2,
-    title: 'Os mesmos exemplos, nos quatro níveis',
+    title: 'O sanduíche, da Aula 1 aos quatro níveis',
     prompt:
-      'Na Aula 1, vocês ficaram só no nível do ALGORITMO. Agora, os MESMOS exemplos — o sanduíche e a rota — nos quatro níveis.',
+      'Na Aula 1, vocês fizeram o sanduíche como intenção → instruções. Agora, o MESMO sanduíche, completo nos quatro níveis.',
     kind: 'conceito',
-    artList: ['sandwich', 'map'],
+    artList: ['sandwich'],
     table: {
-      head: ['Nível', 'Sanduíche', 'Rota', 'Agendador (hoje)'],
+      head: ['Nível', 'Sanduíche'],
       rows: [
-        ['Problema', '“preciso matar a fome”', '“preciso chegar ao hospital”', 'evitar duas aulas na mesma sala'],
-        ['Algoritmo', '“pão → recheio → fechar”', '“pegar a linha A, descer na praça, pegar a B”', 'receber → validar → comparar → decidir'],
-        ['Programa', '“receita escrita: forno a 180 °C”', '“app de navegação com o mapa”', 'a função que recebe duas datas e devolve verdadeiro/falso'],
-        ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, levou 20 min”', 'pedido 14h30–15h30 sobre a reserva 14h–15h → “recusado”'],
+        ['Problema', '“Prepare um sanduíche” (a intenção)'],
+        ['Algoritmo', 'separe duas fatias → coloque o recheio → (se houver restrição, troque o ingrediente)'],
+        ['Programa', 'a receita escrita: forno a 180 °C por 5 min'],
+        ['Execução', '“fiz hoje: ficou bom”'],
       ],
     },
+    note:
+      'Aula 1: só as duas primeiras linhas — PROBLEMA (a intenção) e ALGORITMO (as instruções). Hoje completamos com PROGRAMA e EXECUÇÃO.',
     definition:
       'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
     robotThinking: 'Aplicando aos exemplos…',
