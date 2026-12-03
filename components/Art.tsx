@@ -486,5 +486,7 @@ export function AnalogyArt({ kind }: { kind: string }) {
   if (kind === 'delivery') return <DeliveryArt />
   if (kind === 'checklist') return <ChecklistArt />
   if (kind === 'levels') return <LevelsArt />
+  if (kind === 'sandwich') return <SandwichArt />
+  if (kind === 'map') return <MapStage step={2} />
   return null
 }

@@ -72,7 +72,7 @@ export interface Phase {
   } // kind 'conceito' (diagrama de contraste)
   analogies?: { icon: string; title: string; detail: string }[] // kind 'conceito'
   art?: 'sandwich' | 'map' | 'goal' | 'airport' | 'delivery' // kind 'conceito' (ilustração)
-  artList?: ('goal' | 'airport' | 'delivery' | 'checklist' | 'levels')[] // ilustrações de analogia (qualquer fase)
+  artList?: ('goal' | 'airport' | 'delivery' | 'checklist' | 'levels' | 'sandwich' | 'map')[] // ilustrações de analogia (qualquer fase)
   analogyDelta?: ('sandwich' | 'map')[] // analogias da Aula 1 estendidas (v1 → e se…)
   recap?: { name: string; detail?: string }[] // retomada: conceitos da aula anterior
   table?: { head: string[]; rows: string[][] } // tabela genérica de apoio
@@ -859,31 +859,27 @@ export const PHASES: Phase[] = [
     prompt:
       'Toda abstração introduz camadas. Entre elas, uma interface: o que uma camada precisa saber da outra.',
     kind: 'conceito',
-    artList: ['levels'],
+    artList: ['levels', 'sandwich', 'map'],
     definition:
       'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
-    concept: [
-      {
-        label: 'Problema',
-        detail:
-          'O que é necessário. Ex.: “evitar duas aulas na mesma sala”; “a coordenação precisa saber quem pediu”.',
-      },
-      {
-        label: 'Algoritmo',
-        detail:
-          'O que deve fazer. Ex.: receber → validar → selecionar → comparar → decidir; “há conflito se novo_início < fim_existente E novo_fim > início_existente”.',
-      },
-      {
-        label: 'Programa',
-        detail:
-          'Como é feito. Ex.: uma função que recebe duas datas e devolve verdadeiro/falso — com tipos, sintaxe e bibliotecas.',
-      },
-      {
-        label: 'Execução',
-        detail:
-          'O que faz. Ex.: já existe reserva das 14h às 15h; chega um pedido das 14h30 às 15h30; o sistema responde “recusado”.',
-      },
+    note: 'A interface é o que uma camada precisa saber da outra. O resto fica escondido.',
+    sources: [
+      'Wing (2008): o processo de abstração introduz camadas; interfaces bem definidas permitem construir sistemas complexos.',
+      'Armoni (2013): hierarquia PGK — problema → algoritmo → programa → execução.',
+      'Perrenet, Groote & Kaasenbrood (2005): a hierarquia original.',
     ],
+    robotThinking: 'Subindo e descendo níveis…',
+    robotCorrect: '',
+    robotWrong: '',
+  },
+  {
+    id: 'a3_exemplos',
+    act: 'EXEMPLOS',
+    activity: 1,
+    title: 'As analogias em quatro níveis',
+    prompt:
+      'Na Aula 1, vocês pararam na linha do ALGORITMO — as instruções do sanduíche, o trajeto da rota. Vejam os dois nos quatro níveis.',
+    kind: 'conceito',
     table: {
       head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
       rows: [
@@ -893,13 +889,26 @@ export const PHASES: Phase[] = [
         ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, o trajeto levou 20 min”'],
       ],
     },
-    note: 'Na Aula 1, vocês pararam na linha do ALGORITMO (as instruções / o trajeto). Hoje: as outras três.',
-    sources: [
-      'Wing (2008): o processo de abstração introduz camadas; interfaces bem definidas permitem construir sistemas complexos.',
-      'Armoni (2013): hierarquia PGK — problema → algoritmo → programa → execução.',
-      'Perrenet, Groote & Kaasenbrood (2005): a hierarquia original.',
+    concept: [
+      {
+        label: 'No agendador: problema',
+        detail: 'evitar duas aulas na mesma sala; a coordenação precisa saber quem pediu.',
+      },
+      {
+        label: 'No agendador: algoritmo',
+        detail: 'receber → validar → selecionar → comparar → decidir.',
+      },
+      {
+        label: 'No agendador: programa',
+        detail: 'a função que recebe duas datas e devolve verdadeiro/falso.',
+      },
+      {
+        label: 'No agendador: execução',
+        detail:
+          'já existe reserva das 14h às 15h; chega um pedido das 14h30 às 15h30; o sistema responde “recusado”.',
+      },
     ],
-    robotThinking: 'Subindo e descendo níveis…',
+    robotThinking: 'Aplicando aos exemplos…',
     robotCorrect: '',
     robotWrong: '',
   },
