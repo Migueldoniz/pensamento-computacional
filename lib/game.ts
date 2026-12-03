@@ -873,45 +873,6 @@ export const PHASES: Phase[] = [
     robotWrong: '',
   },
   {
-    id: 'a3_exemplos',
-    act: 'EXEMPLOS',
-    activity: 1,
-    title: 'Os mesmos exemplos, com tudo completo',
-    prompt:
-      'A ideia completa: toda abstração introduz camadas (Wing). No algoritmo, são quatro — problema → algoritmo → programa → execução (Armoni). Agora, os MESMOS exemplos da Aula 1.',
-    kind: 'conceito',
-    artList: ['sandwich', 'map'],
-    table: {
-      head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
-      rows: [
-        ['Problema', '“preciso matar a fome”', '“preciso chegar ao hospital”'],
-        ['Algoritmo', '“pão → recheio → fechar”', '“pegar a linha A, descer na praça, pegar a B”'],
-        ['Programa', '“receita escrita: forno a 180 °C por 5 min”', '“app de navegação com o mapa e os tempos”'],
-        ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, o trajeto levou 20 min”'],
-      ],
-    },
-    concept: [
-      { label: 'No agendador: problema', detail: 'evitar duas aulas na mesma sala; a coordenação precisa saber quem pediu.' },
-      { label: 'No agendador: algoritmo', detail: 'receber → validar → selecionar → comparar → decidir.' },
-      { label: 'No agendador: programa', detail: 'a função que recebe duas datas e devolve verdadeiro/falso.' },
-      {
-        label: 'No agendador: execução',
-        detail:
-          'já existe reserva das 14h às 15h; chega um pedido das 14h30 às 15h30; o sistema responde “recusado”.',
-      },
-    ],
-    definition:
-      'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
-    note: 'Na Aula 1, vocês pararam na linha do ALGORITMO. Hoje: as outras três.',
-    sources: [
-      'Wing (2008): camadas e interfaces.',
-      'Armoni (2013): os quatro níveis.',
-    ],
-    robotThinking: 'Aplicando aos exemplos…',
-    robotCorrect: '',
-    robotWrong: '',
-  },
-  {
     id: 'a3_pesquisa',
     act: 'PESQUISA',
     activity: 2,
@@ -927,6 +888,38 @@ export const PHASES: Phase[] = [
       hint: 'Procure: o que a abstração introduz (Wing); e quais são os quatro níveis (Armoni/Perrenet).',
     },
     robotThinking: 'Aguardando a pesquisa…',
+    robotCorrect: '',
+    robotWrong: '',
+  },
+  {
+    id: 'a3_exemplos',
+    act: 'EXEMPLOS',
+    activity: 2,
+    title: 'Os mesmos exemplos — antes e depois',
+    prompt:
+      'Os mesmos exemplos da Aula 1. Antes: vocês só viram o nível do ALGORITMO. Depois: os quatro níveis.',
+    kind: 'conceito',
+    artList: ['sandwich', 'map'],
+    contrast: {
+      leftTitle: 'Antes (Aula 1)',
+      leftText: 'O sanduíche eram as INSTRUÇÕES.\nA rota era o TRAJETO.',
+      leftNote: 'só o nível do ALGORITMO',
+      rightTitle: 'Depois (Aula 3)',
+      rightText: 'Os mesmos exemplos, nos QUATRO níveis.',
+      rightNote: 'problema → algoritmo → programa → execução',
+    },
+    table: {
+      head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
+      rows: [
+        ['Problema', '“preciso matar a fome”', '“preciso chegar ao hospital”'],
+        ['Algoritmo', '“pão → recheio → fechar”', '“pegar a linha A, descer na praça, pegar a B”'],
+        ['Programa', '“receita escrita: forno a 180 °C por 5 min”', '“app de navegação com o mapa e os tempos”'],
+        ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, o trajeto levou 20 min”'],
+      ],
+    },
+    definition:
+      'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
+    robotThinking: 'Comparando antes e depois…',
     robotCorrect: '',
     robotWrong: '',
   },
