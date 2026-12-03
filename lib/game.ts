@@ -904,7 +904,7 @@ export const PHASES: Phase[] = [
       intro: 'Leia o trecho e responda com as suas palavras.',
       prompt:
         'Segundo Wing (2008), o que o processo de abstração introduz — e o que as interfaces entre camadas permitem?',
-      sourceLabel: 'Abrir as fontes (Wing + Armoni)',
+      sourceLabel: 'Abrir a fonte (Wing, 2008)',
       sourceUrl: '/fonte3',
       minutes: 3,
       hint: 'Procure a palavra “camadas” e a expressão “interfaces bem definidas”.',
@@ -915,7 +915,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo1',
-    act: 'JOGO 1/5',
+    act: 'JOGO 1/4',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“Precisamos evitar duas aulas na mesma sala.”',
@@ -934,7 +934,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo2',
-    act: 'JOGO 2/5',
+    act: 'JOGO 2/4',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“Receber → validar → selecionar → comparar → decidir.”',
@@ -953,7 +953,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo3',
-    act: 'JOGO 3/5',
+    act: 'JOGO 3/4',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“if (novoInicio < fimExistente && novoFim > inicioExistente) return CONFLITO”',
@@ -972,7 +972,7 @@ export const PHASES: Phase[] = [
   },
   {
     id: 'a3_jogo4',
-    act: 'JOGO 4/5',
+    act: 'JOGO 4/4',
     activity: 3,
     title: 'Em que nível está?',
     prompt: '“Rodei o sistema com 14h–15h e 14h30–15h30: ele recusou e mostrou ‘conflito’.”',
@@ -988,25 +988,6 @@ export const PHASES: Phase[] = [
     robotThinking: 'Classificando o nível…',
     robotCorrect: 'Um caso concreto.',
     robotWrong: 'Isso é um caso rodado…',
-  },
-  {
-    id: 'a3_jogo5',
-    act: 'JOGO 5/5',
-    activity: 3,
-    title: 'Em que nível está?',
-    prompt: '“A coordenação precisa conseguir cancelar uma reserva já aprovada.”',
-    kind: 'single',
-    options: [
-      { id: 'problema', label: 'Problema' },
-      { id: 'algoritmo', label: 'Algoritmo' },
-      { id: 'programa', label: 'Programa' },
-      { id: 'execucao', label: 'Execução' },
-    ],
-    correctIds: ['problema'],
-    explain: 'É o nível do PROBLEMA: uma necessidade, ainda sem dizer como fazer.',
-    robotThinking: 'Classificando o nível…',
-    robotCorrect: 'Necessidade, não solução.',
-    robotWrong: 'Isso ainda não diz como.',
   },
   {
     id: 'a3_simulacao',

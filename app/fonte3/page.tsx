@@ -12,10 +12,13 @@ export default function Fonte3Page({ searchParams }: { searchParams: { room?: st
     <div className="wrap" style={{ maxWidth: 760, margin: '0 auto' }}>
       <div className="act">Etapa de pesquisa</div>
       <h1 style={{ marginBottom: 4 }}>Fontes de pesquisa (Aula 3)</h1>
+      <p className="small muted" style={{ marginTop: 0 }}>
+        Leia a <strong>fonte principal</strong> e responda. As complementares são opcionais.
+      </p>
 
       <div className="col" style={{ gap: 18, marginTop: 8 }}>
         <section className="source">
-          <div className="source-tag">Fonte 1 · JCR</div>
+          <div className="source-tag">Fonte principal · JCR</div>
           <h3>Wing (2008) — o processo de abstração introduz camadas</h3>
           <div className="quote">
             “The abstraction process introduces layers. In computing, we work simultaneously with at
@@ -48,7 +51,7 @@ export default function Fonte3Page({ searchParams }: { searchParams: { room?: st
         </section>
 
         <section className="source">
-          <div className="source-tag">Fonte 2 · conceitual</div>
+          <div className="source-tag">Complementar · opcional</div>
           <h3>Armoni (2013) — os quatro níveis (hierarquia PGK)</h3>
           <div className="quote">
             “we rename level 3 of the PGK-hierarchy as the algorithm level (instead of the object
@@ -79,7 +82,7 @@ export default function Fonte3Page({ searchParams }: { searchParams: { room?: st
         </section>
 
         <section className="source">
-          <div className="source-tag">Fonte 3 · origem do quadro</div>
+          <div className="source-tag">Complementar · opcional</div>
           <h3>Perrenet, Groote &amp; Kaasenbrood (2005) — a hierarquia original</h3>
           <div className="quote">
             <strong>Resumo (não é citação):</strong> é de onde vem a hierarquia PGK (as iniciais dos
