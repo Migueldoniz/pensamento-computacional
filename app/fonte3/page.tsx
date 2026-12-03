@@ -79,14 +79,37 @@ export default function Fonte3Page({ searchParams }: { searchParams: { room?: st
 
         <section className="source">
           <div className="source-tag">Fonte 3 · origem do quadro</div>
-          <h3>Perrenet, Groote &amp; Kaasenbrood (2005) — a hierarquia original</h3>
+          <h3>Perrenet, Groote &amp; Kaasenbrood (2005) — os quatro níveis</h3>
           <div className="quote">
-            <strong>Resumo (não é citação):</strong> é de onde vem a hierarquia PGK (as iniciais dos
-            autores) adaptada por Armoni — os estudantes compreendem o conceito de algoritmo em{' '}
-            <mark>níveis de abstração</mark> distintos.
+            <p style={{ margin: '0 0 8px' }}>
+              <mark>Execution level:</mark> “the algorithm is a specific run on a concrete specific
+              machine; its execution time is determined by the machine.”
+            </p>
+            <p style={{ margin: '0 0 8px' }}>
+              <strong>Program level:</strong> “the algorithm is a process, described by a specific
+              executable programming language; execution time depends on the input.”
+            </p>
+            <p style={{ margin: '0 0 8px' }}>
+              <strong>Object level:</strong> “the algorithm is not connected with a specific
+              programming language; it can be viewed as an object (versus process)…”
+            </p>
+            <p style={{ margin: '0' }}>
+              <strong>Problem level:</strong> “the algorithm can be viewed as a black box; the
+              perspective of thought is ‘given a problem, which type of algorithm is suitable?’…”
+            </p>
+            <div className="small muted" style={{ marginTop: 8 }}>
+              — PERRENET, GROOTE &amp; KAASENBROOD, 2005, seção “Levels of Abstraction”, p. 65
+              (citação literal)
+            </div>
           </div>
           <p className="small muted" style={{ margin: '0 0 12px' }}>
-            PERRENET, J. C.; GROOTE, J. F.; KAASENBROOD, E. J. Exploring students’ understanding of
+            <strong>Tradução:</strong> <mark>execução</mark> = uma execução específica, com inputs
+            específicos, numa máquina específica; <strong>programa</strong> = o algoritmo numa
+            linguagem executável específica; <strong>objeto/algoritmo</strong> = a solução
+            independente de linguagem; <strong>problema</strong> = o algoritmo como caixa-preta.
+          </p>
+          <p className="small muted" style={{ margin: '0 0 12px' }}>
+            PERRENET, J. C.; GROOTE, J. F.; KAASENBROOD, E. J. Exploring students' understanding of
             the concept of algorithm: levels of abstraction. <em>ACM SIGCSE Bulletin</em>, v. 37, n.
             3, p. 64–68, 2005.
           </p>

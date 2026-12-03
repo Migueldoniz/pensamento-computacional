@@ -903,14 +903,14 @@ export const PHASES: Phase[] = [
     table: {
       head: ['Nível', 'Sanduíche'],
       rows: [
-        ['Problema', '“Prepare um sanduíche” (a intenção)'],
-        ['Algoritmo', 'separe duas fatias → coloque o recheio → (se houver restrição, troque o ingrediente)'],
-        ['Programa', 'a receita escrita: forno a 180 °C por 5 min'],
-        ['Execução', '“fiz hoje: ficou bom”'],
+        ['Problema', '“Prepare um sanduíche” (o que é preciso — caixa-preta)'],
+        ['Algoritmo', 'separar duas fatias → rechear → fechar (independente de linguagem)'],
+        ['Programa', 'a receita com parâmetros exatos: 2 fatias, 50 g, forno a 180 °C por 5 min'],
+        ['Execução', '“rodei com ESTE pão integral e ESTE queijo prato — saiu este sanduíche, em 2 min” (um caso específico, com inputs concretos)'],
       ],
     },
     note:
-      'Aula 1: só as duas primeiras linhas — PROBLEMA (a intenção) e ALGORITMO (as instruções). Hoje completamos com PROGRAMA e EXECUÇÃO.',
+      'Aula 1: só PROBLEMA (o que é preciso) e ALGORITMO (os passos). Hoje completamos com PROGRAMA (parâmetros exatos) e EXECUÇÃO (um caso específico, com inputs concretos).',
     definition:
       'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
     robotThinking: 'Aplicando aos exemplos…',
