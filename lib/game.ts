@@ -859,28 +859,7 @@ export const PHASES: Phase[] = [
     prompt:
       'Toda abstração introduz camadas. Entre elas, uma interface: o que uma camada precisa saber da outra.',
     kind: 'conceito',
-    artList: ['levels'],
-    definition:
-      'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
-    note: 'A interface é o que uma camada precisa saber da outra. O resto fica escondido.',
-    sources: [
-      'Wing (2008): o processo de abstração introduz camadas; interfaces bem definidas permitem construir sistemas complexos.',
-      'Armoni (2013): hierarquia PGK — problema → algoritmo → programa → execução.',
-      'Perrenet, Groote & Kaasenbrood (2005): a hierarquia original.',
-    ],
-    robotThinking: 'Subindo e descendo níveis…',
-    robotCorrect: '',
-    robotWrong: '',
-  },
-  {
-    id: 'a3_exemplos',
-    act: 'EXEMPLOS',
-    activity: 1,
-    title: 'As analogias em quatro níveis',
-    prompt:
-      'Na Aula 1, vocês pararam na linha do ALGORITMO — as instruções do sanduíche, o trajeto da rota. Vejam os dois nos quatro níveis.',
-    kind: 'conceito',
-    artList: ['sandwich', 'map'],
+    artList: ['levels', 'sandwich', 'map'],
     table: {
       head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
       rows: [
@@ -890,26 +869,15 @@ export const PHASES: Phase[] = [
         ['Execução', '“fiz hoje: ficou bom”', '“hoje, às 8h, o trajeto levou 20 min”'],
       ],
     },
-    concept: [
-      {
-        label: 'No agendador: problema',
-        detail: 'evitar duas aulas na mesma sala; a coordenação precisa saber quem pediu.',
-      },
-      {
-        label: 'No agendador: algoritmo',
-        detail: 'receber → validar → selecionar → comparar → decidir.',
-      },
-      {
-        label: 'No agendador: programa',
-        detail: 'a função que recebe duas datas e devolve verdadeiro/falso.',
-      },
-      {
-        label: 'No agendador: execução',
-        detail:
-          'já existe reserva das 14h às 15h; chega um pedido das 14h30 às 15h30; o sistema responde “recusado”.',
-      },
+    definition:
+      'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
+    note: 'Na Aula 1, vocês pararam na linha do ALGORITMO (as instruções / o trajeto). Hoje: as outras três.',
+    sources: [
+      'Wing (2008): o processo de abstração introduz camadas; interfaces bem definidas permitem construir sistemas complexos.',
+      'Armoni (2013): hierarquia PGK — problema → algoritmo → programa → execução.',
+      'Perrenet, Groote & Kaasenbrood (2005): a hierarquia original.',
     ],
-    robotThinking: 'Aplicando aos exemplos…',
+    robotThinking: 'Subindo e descendo níveis…',
     robotCorrect: '',
     robotWrong: '',
   },
