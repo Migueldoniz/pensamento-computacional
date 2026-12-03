@@ -859,7 +859,7 @@ export const PHASES: Phase[] = [
     prompt:
       'Toda abstração introduz camadas. Entre elas, uma interface: o que uma camada precisa saber da outra.',
     kind: 'conceito',
-    artList: ['levels', 'sandwich', 'map'],
+    artList: ['levels'],
     definition:
       'Nível de abstração = o que você decide em cada camada e o que esconde atrás da interface.',
     note: 'A interface é o que uma camada precisa saber da outra. O resto fica escondido.',
@@ -880,6 +880,7 @@ export const PHASES: Phase[] = [
     prompt:
       'Na Aula 1, vocês pararam na linha do ALGORITMO — as instruções do sanduíche, o trajeto da rota. Vejam os dois nos quatro níveis.',
     kind: 'conceito',
+    artList: ['sandwich', 'map'],
     table: {
       head: ['Nível', 'Sanduíche (Aula 1)', 'Rota (Aula 1)'],
       rows: [
